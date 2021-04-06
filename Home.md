@@ -10,12 +10,12 @@
 # Basic Requirements
 
 ##Functional
-1. Contact Us Form / patient Form
-2.Verify password (security log in).
-3.Add/Delete posts , Articles , Gallery, Events
-4.ChatBot
-5.Search Functionality
-6.Website Language is Hebrew
+1.Contact Us Form / patient Form.
+2.Verify password (security log in).
+3.Add/Delete posts , Articles , Gallery, Events.
+4.ChatBot.
+5.Search Functionality.
+6.Website Language is Hebrew.
 
 ## Non Functional
 1.Website Visitors Can make the font larger.
