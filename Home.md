@@ -34,10 +34,10 @@
 * Pre-conditions: 
       * He /She should be Authenticated by logging in.
 * Basic Flow: 
-      * Admin will enter the Control panel for the website
-      * Chose in which section he want to edit
-      * Add/delete content
-      * Save changes. 
+1. Admin will enter the Control panel for the website
+1. Chose in which section he want to edit
+1. Add/delete content
+1. Save changes. 
 * Alternative flow: 
 * Exception Flow: 
       * Error login 
