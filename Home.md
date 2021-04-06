@@ -18,9 +18,9 @@
 * Website Language is Hebrew.
 
 ## Non Functional
-1.Website Visitors Can make the font larger.
-2.Responsive website for Android 4.4.2 and iOS 10.0 and above. 
-3.Download and print documents 
+1. Website Visitors Can make the font larger.
+1. Responsive website for Android 4.4.2 and iOS 10.0 and above. 
+1. Download and print documents 
 
 
 #  הרחבה
