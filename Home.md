@@ -35,6 +35,9 @@ Motaz tamimi
 
 
 #  USE_Cases
+
+![](https://github.com/MustafaAbuGhannam/website_project/public/imges/UmlProject.jpeg)
+
 ###  Name : 
 
       Website management .
@@ -107,4 +110,3 @@ Motaz tamimi
 ###  Post-conditions : 
 
       The user will save time contacting the center.  
-![](https://github.com/MustafaAbuGhannam/website_project/blob/master/UML.png)
