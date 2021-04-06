@@ -11,8 +11,7 @@
 
 ##Functional
 1. Contact Us Form / patient Form
-*1. Verify password (security log in).
-2.
+2.Verify password (security log in).
 3.Add/Delete posts , Articles , Gallery, Events
 4.ChatBot
 5.Search Functionality
