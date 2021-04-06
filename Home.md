@@ -5,7 +5,7 @@ Mahmoud
  
 Mazen
 
-Mustafa
+Mustafa Abu Ghannam
 
 Mutaz
 
@@ -29,12 +29,12 @@ Mutaz
 1. Website Language is Hebrew.
 
 ## Non Functional
-1. Website Visitors Can make the font larger.
-1. Responsive website for Android 4.4.2 and iOS 10.0 and above. 
+1. Website Visitors Can Change the Font size between 16px , 24px and 28px
+1. the website will be tested on Samsung Galaxy S5 , iPhoneX, iPad Pro and on  PCs with resolution of 1920 * 1080
 1. Download and print documents 
 
 
-#  הרחבה
+#  USE_Cases
 ###  Name : 
 
       Website management .
