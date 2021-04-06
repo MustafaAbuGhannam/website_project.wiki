@@ -24,6 +24,7 @@
 
 
 #  הרחבה
+1. 
 * Name: 
       * Website management
 * Brief Description: 
@@ -43,6 +44,23 @@
 * Post-conditions: 
       * the content will appear  on the WEB. 
 
-
-
+***
+1. 
+* Name: 
+      * Search Subject
+* Brief Description: 
+      * The Website visitor can search word or a content on the website.
+* Actor: 
+      * Website visitor
+* Pre-conditions: 
+      * NON
+* Basic Flow: 
+      * Website visitor click on the search icon
+      * Type what he want to search
+      * The website will show him the relative results.
+* Alternatieve flow: 
+* Exception Flow: 
+      * The word that the website visitor want to search doesn’t appear in any content. The website will show him “Result 0” .
+* Post-conditions: 
+      * The user will get what he searched for. 
 ![](https://github.com/MustafaAbuGhannam/website_project/blob/master/UML.png)
