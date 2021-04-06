@@ -9,7 +9,7 @@
 בניית אתר שמעניק מקום לפרסום חדשות, פעיליות, אירועים, מידע על המרכז עצמו. גם לאפשר למטופלים לשלוח טפסים מקוונים דרך האתר. לקבל תשובות מהירות על השאלות שלו.
 # Basic Requirements
 
-##Functional
+## Functional
 1. Contact Us Form / patient Form.
 1. Verify password (security log in).
 1. Add/Delete posts , Articles , Gallery, Events.
@@ -24,63 +24,76 @@
 
 
 #  הרחבה
-1. 
-* Name: 
-      * Website management
-* Brief Description: 
-      * the admin can control all the content on the website
-* Actor: 
-      * Admin
-* Pre-conditions: 
-      * He /She should be Authenticated by logging in.
-* Basic Flow: 
-1. Admin will enter the Control panel for the website
-1. Chose in which section he want to edit
-1. Add/delete content
-1. Save changes. 
-* Alternative flow: 
-* Exception Flow: 
-      * Error login 
-* Post-conditions: 
-      * the content will appear  on the WEB. 
+### * Name : 
+
+      Website management .
+### * Brief Description : 
+
+      The admin can control all the content on the website .
+### * Actor :
+
+      Admin .
+### * Pre-conditions :
+
+      He /She should be Authenticated by logging in.
+### * Basic Flow: 
+> 1. Admin will enter the Control panel for the website
+> 1. Chose in which section he want to edit
+> 1. Add/delete content
+> 1. Save changes. 
+### * Alternative flow: 
+### * Exception Flow: 
+
+      Error login 
+### * Post-conditions :
+ 
+      The content will appear  on the WEB. 
 
 ***
-2. 
-* Name: 
-      * Search Subject
-* Brief Description: 
-      * The Website visitor can search word or a content on the website.
-* Actor: 
-      * Website visitor
-* Pre-conditions: 
-      * NON
-* Basic Flow: 
-      * Website visitor click on the search icon
-      * Type what he want to search
-      * The website will show him the relative results.
-* Alternative flow: 
-* Exception Flow: 
-      * The word that the website visitor want to search doesn’t appear in any content. The website will show him “Result 0” .
-* Post-conditions: 
-      * The user will get what he searched for. 
-***
-3. 
-* Name: 
-      * Interact with The Bot
-* Brief Description: 
-      * The Website visitor can get a quick answer to common question. 
-* Actor: 
-      * Website visitor
-* Pre-conditions: 
-      * NON
-* Basic Flow: 
-      * The Bot give the user a common question 
-      * the user chose the question 
-      * the bot put IN front of him a potential answers for that question. 
+### * Name :
 
-* Alternative flow: 
-* Exception Flow: 
-      * If the Website Visitor couldn’t find his question. The bot will provide him with the contact information of the Center, or direct him to contact us form. 
-* Post-conditions: 
-      * the user will save time contacting the center.  
+      Search Subject .
+### * Brief Description : 
+
+      The Website visitor can search word or a content on the website.
+### * Actor : 
+
+      Website visitor
+### * Pre-conditions :
+      NON
+### * Basic Flow:
+> 1. Website visitor click on the search icon
+> 1. Type what he want to search
+> 1. The website will show him the relative results.
+### * Alternative flow: 
+### * Exception Flow: 
+
+      The word that the website visitor want to search doesn’t appear in any content. The website will show him “Result 0” .
+### * Post-conditions: 
+
+      The user will get what he searched for. 
+***
+### * Name : 
+
+      Interact with The Bot .
+### * Brief Description : 
+
+      The Website visitor can get a quick answer to common question. 
+### * Actor : 
+      
+      Website visitor .
+### * Pre-conditions :
+
+      NON.
+### * Basic Flow : 
+> 1. The Bot give the user a common question .
+> 1. The user chose the question .
+> 1. The bot put IN front of him a potential answers for that question. 
+### * Alternative flow : 
+### * Exception Flow :
+
+      If the Website Visitor couldn’t find his question. The bot will provide him with the contact information of the Center, or direct him to contact us form. 
+### * Post-conditions : 
+
+      The user will save time contacting the center.  
 ![](https://github.com/MustafaAbuGhannam/website_project/blob/master/UML.png)
