@@ -7,3 +7,4 @@
 <br/>
 
 # **Component Diagram:**
+![ComponentDiagramjpeg](https://user-images.githubusercontent.com/80034478/115548180-db784180-a2af-11eb-8e23-eef0224bd745.jpeg)
