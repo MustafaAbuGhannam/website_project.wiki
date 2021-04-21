@@ -1,3 +1,6 @@
+# **Risk Management:**
+<br>
+
 |  #|  Risk |  Likely to occur | Steps to reduce risk  |  Response |  Severity |
 |:-:|---|:-:|---|---|:-:|
 |  1 |Customer may change some <br/>features during the production time| Medium  |  we will try to make a meeting with the Customer<br> every two weeks to insure that we know every thing he needs |discussing the new features <br/> and see if we can fit them in the app|  Medium |
