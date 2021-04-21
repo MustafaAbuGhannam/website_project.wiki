@@ -1,5 +1,5 @@
 # **Risk Management:**
-<br>
+
 
 |  #|  Risk |  Likely to occur | Steps to reduce risk  |  Response |  Severity |
 |:-:|---|:-:|---|---|:-:|
