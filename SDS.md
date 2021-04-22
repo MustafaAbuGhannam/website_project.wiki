@@ -12,4 +12,8 @@
 <br/>
 
 # **DataBase Diagram:**
-![DatabaseDiagram](https://user-images.githubusercontent.com/80034478/115675313-27ca8c80-a357-11eb-881d-b8f8f0c45741.jpeg)
+ <div align="center">
+  <img width="90%" height="100%" src="https://user-images.githubusercontent.com/80034478/115675313-27ca8c80-a357-11eb-881d-b8f8f0c45741.jpeg
+">
+</div>
+
