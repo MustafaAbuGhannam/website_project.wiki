@@ -8,3 +8,8 @@
 
 # **Component Diagram:**
 ![ComponentDiagramjpeg](https://user-images.githubusercontent.com/80034478/115548180-db784180-a2af-11eb-8e23-eef0224bd745.jpeg)
+
+<br/>
+
+# **DataBase Diagram:**
+![DatabaseDiagram](https://user-images.githubusercontent.com/80034478/115675313-27ca8c80-a357-11eb-881d-b8f8f0c45741.jpeg)
