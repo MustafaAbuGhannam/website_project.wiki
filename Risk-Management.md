@@ -8,3 +8,5 @@
 | 3  | difficulties in designing the website  |  High |  learn ways to help us make good web designs | use the internet to learn good design skills  | High  |
 |  4 |  limitations on storage size on the server  | low  | we will try to not saving videos on the server insted we will save links to the  videos on YouTube  | we will ask the organization to buy more storage | low   |
 | 5  |  Time Shortage  | High  | try to organize production steps using Agile  ways |  team members will assist in helping the member with managements difficulties |  Medium |
+| 6  |  Creating search engine by react library may not work /found because of language  | High  |try to ask a help from the lecturer or searching more libraries | we creating a search engine by us from Zero without any libraries |  High|
+| 7  | difficulties adding questions to ChatBot in Admin  | Medium  | try to use some react ChatBot libraries or| created Add ChatBot questions by our self  |  High|
