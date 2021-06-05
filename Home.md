@@ -27,7 +27,8 @@ Motaz tamimi
 1. Chatbot.
 1. Search Functionality.
 1. Website Language is Hebrew.
-1. The Website will support GoogleChrome, Safari
+1. The Website will support GoogleChrome, Safari , Edge.
+1.Add/ edit content of inside pages. 
 
 ## Non Functional
 1. Website Visitors Can Change the Font size between 16px , 24px and 28px
