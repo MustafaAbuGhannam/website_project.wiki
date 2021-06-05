@@ -23,7 +23,7 @@ Motaz tamimi
 ## Functional
 1. Contact Us Form.
 1. Verify password (security log in).
-1.Add/Delete Articles, Gallery, questions for the Chatbot,News,videos, SlideShow Img, Doctor information . 
+1. Add/Delete Articles, Gallery, questions for the Chatbot,News,videos, SlideShow Img, Doctor information . 
 1. Chatbot.
 1. Search Functionality.
 1. Website Language is Hebrew.
